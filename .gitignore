@@ -1,0 +1,9 @@
+# Virtual Environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# DeepEval Cache and Output Logs
+.deepeval/
+.pytest_cache/
